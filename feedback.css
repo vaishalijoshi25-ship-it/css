@@ -1,0 +1,152 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 8px;
+  /* make round form corner */
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+body {
+  background-color: #f0f8ff; 
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  /* all items arranged  vertically  */
+  min-height: 100vh;
+  /* min height element can have */
+}
+header {
+    font-size: 30px;
+  background: #1E3A8A;
+  color: white;
+  text-align: center;
+  padding: 30px ;
+  border-bottom: 3px solid #FACC15;
+}
+nav {
+  background-color: #004080; 
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  /* easy to align elements into rows and columns */
+  justify-content: center;
+  flex-wrap: wrap;
+  /* if there is no space item should move to next line */
+}
+nav ul li a:hover {
+  background-color: #FACC15;
+  color: #1E3A8A;
+  transform: scale(1.1);
+  text-decoration: none;
+
+
+}
+
+nav li {
+  margin: 15px;
+  padding: 20px;
+}
+
+nav a {
+    font-size: 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: white;
+  text-decoration: none;
+}
+
+main {
+  flex: 1;
+  padding: 30px;
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  border-top: 5px solid #003366;
+}
+
+form label {
+  font-weight: bold;
+  color: #003366;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #004080;
+  border-radius: 6px;
+  margin-top: 5px;
+  font-size: 1em;
+}
+
+textarea {
+  resize: none;
+  /* stays fixed cannot be drageed */
+}
+
+input[type="radio"] {
+  margin-right: 5px;
+  /* radio button use to select one  */
+}
+
+button {
+  background-color: #003366;
+  color: #ffeb3b;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #002244;
+  color: white;
+}
+footer {
+  background-color: #003366;
+  color: #ffeb3b;
+  text-align: center;
+  padding: 12px 0;
+  font-weight: bold;
+  margin-top: auto;
+}
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  main {
+    width: 95%;
+    padding: 25px;
+  }
+
+  main p, address {
+    font-size: 18px;
+  }
+}
